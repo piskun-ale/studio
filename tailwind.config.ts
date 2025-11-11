@@ -12,6 +12,8 @@ export default {
       fontFamily: {
         body: ['Inter', 'sans-serif'],
         headline: ['Inter', 'sans-serif'],
+        serif: ['Georgia', 'serif'],
+        mono: ['Menlo', 'monospace'],
         code: ['monospace'],
       },
       colors: {
