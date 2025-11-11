@@ -2,7 +2,7 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'TypeForge',
+  title: 'Text Editor',
   description: 'A simple text editor for a clean and focused writing experience.',
 };
 
