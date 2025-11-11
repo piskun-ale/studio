@@ -25,7 +25,7 @@ export function Editor() {
   const [fontSize, setFontSize] = useState(14);
   const [fontFamily, setFontFamily] = useState("font-body");
   const [text, setText] = useState(
-    "Welcome to TypeForge! Start typing here. You can adjust the font size and family using the controls above."
+    "Піскун О.О. КНТ-124м\nПростий текстовий редактор\nЛабораторна работа №2 з дисципліни: \"Керування ресурсами в інженерії програмного забезпечення\nмобільних систем\"\nПеревірив: Степаненко О.О."
   );
 
   const increaseSize = () => setFontSize((prev) => Math.min(32, prev + 1));
