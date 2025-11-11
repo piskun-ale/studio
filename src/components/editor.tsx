@@ -59,29 +59,31 @@ export function Editor() {
           
           <Separator orientation="vertical" className="h-6 hidden sm:block" />
 
-          <div className="flex items-center gap-1.5">
+          <div className="flex flex-col items-center gap-1">
             <Label className="text-xs font-medium">Size</Label>
-            <Button
-              variant="outline"
-              size="icon"
-              onClick={decreaseSize}
-              className="h-7 w-7 active:scale-95 transition-transform"
-              aria-label="Decrease font size"
-            >
-              <Minus className="h-3.5 w-3.5" />
-            </Button>
-            <span className="w-8 text-center text-xs font-semibold tabular-nums">
-              {fontSize}px
-            </span>
-            <Button
-              variant="outline"
-              size="icon"
-              onClick={increaseSize}
-              className="h-7 w-7 active:scale-95 transition-transform"
-              aria-label="Increase font size"
-            >
-              <Plus className="h-3.5 w-3.5" />
-            </Button>
+            <div className="flex items-center gap-1.5">
+              <Button
+                variant="outline"
+                size="icon"
+                onClick={decreaseSize}
+                className="h-7 w-7 active:scale-95 transition-transform"
+                aria-label="Decrease font size"
+              >
+                <Minus className="h-3.5 w-3.5" />
+              </Button>
+              <span className="w-8 text-center text-xs font-semibold tabular-nums">
+                {fontSize}px
+              </span>
+              <Button
+                variant="outline"
+                size="icon"
+                onClick={increaseSize}
+                className="h-7 w-7 active:scale-95 transition-transform"
+                aria-label="Increase font size"
+              >
+                <Plus className="h-3.5 w-3.5" />
+              </Button>
+            </div>
           </div>
         </div>
       </CardHeader>
