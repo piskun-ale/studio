@@ -22,21 +22,21 @@ const fontOptions = [
 ];
 
 export function Editor() {
-  const [fontSize, setFontSize] = useState(16);
+  const [fontSize, setFontSize] = useState(14);
   const [fontFamily, setFontFamily] = useState("font-body");
   const [text, setText] = useState(
     "Welcome to TypeForge! Start typing here. You can adjust the font size and family using the controls above."
   );
 
-  const increaseSize = () => setFontSize((prev) => Math.min(48, prev + 2));
-  const decreaseSize = () => setFontSize((prev) => Math.max(12, prev - 2));
+  const increaseSize = () => setFontSize((prev) => Math.min(32, prev + 1));
+  const decreaseSize = () => setFontSize((prev) => Math.max(10, prev - 1));
 
   return (
     <Card className="w-full shadow-2xl shadow-primary/10">
-      <CardHeader className="p-4 border-b">
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
+      <CardHeader className="p-3 border-b">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex items-center gap-2 flex-wrap justify-center">
-            <Label htmlFor="font-family-selector" className="text-sm font-medium shrink-0">
+            <Label htmlFor="font-family-selector" className="text-xs font-medium shrink-0">
               Font
             </Label>
             <RadioGroup
@@ -47,9 +47,9 @@ export function Editor() {
               aria-label="Font family"
             >
               {fontOptions.map((option) => (
-                <div key={option.value} className="flex items-center space-x-2">
+                <div key={option.value} className="flex items-center space-x-1.5">
                   <RadioGroupItem value={option.value} id={option.value} />
-                  <Label htmlFor={option.value} className={cn("cursor-pointer", option.value)}>
+                  <Label htmlFor={option.value} className={cn("cursor-pointer text-xs", option.value)}>
                     {option.label}
                   </Label>
                 </div>
@@ -57,30 +57,30 @@ export function Editor() {
             </RadioGroup>
           </div>
           
-          <Separator orientation="vertical" className="h-8 hidden sm:block" />
+          <Separator orientation="vertical" className="h-6 hidden sm:block" />
 
-          <div className="flex items-center gap-2">
-            <Label className="text-sm font-medium">Size</Label>
+          <div className="flex items-center gap-1.5">
+            <Label className="text-xs font-medium">Size</Label>
             <Button
               variant="outline"
               size="icon"
               onClick={decreaseSize}
-              className="h-8 w-8 active:scale-95 transition-transform"
+              className="h-7 w-7 active:scale-95 transition-transform"
               aria-label="Decrease font size"
             >
-              <Minus className="h-4 w-4" />
+              <Minus className="h-3.5 w-3.5" />
             </Button>
-            <span className="w-10 text-center text-sm font-semibold tabular-nums">
+            <span className="w-8 text-center text-xs font-semibold tabular-nums">
               {fontSize}px
             </span>
             <Button
               variant="outline"
               size="icon"
               onClick={increaseSize}
-              className="h-8 w-8 active:scale-95 transition-transform"
+              className="h-7 w-7 active:scale-95 transition-transform"
               aria-label="Increase font size"
             >
-              <Plus className="h-4 w-4" />
+              <Plus className="h-3.5 w-3.5" />
             </Button>
           </div>
         </div>
@@ -90,7 +90,7 @@ export function Editor() {
           value={text}
           onChange={(e) => setText(e.target.value)}
           className={cn(
-            "w-full h-[70vh] min-h-[400px] resize-none border-0 rounded-t-none focus-visible:ring-0 focus-visible:ring-offset-0 p-4 sm:p-6 text-base",
+            "w-full h-[65vh] min-h-[300px] resize-none border-0 rounded-t-none focus-visible:ring-0 focus-visible:ring-offset-0 p-3 sm:p-4 text-sm",
             fontFamily
           )}
           style={{ fontSize: `${fontSize}px`, lineHeight: 1.6 }}
