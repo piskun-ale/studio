@@ -35,7 +35,7 @@ export function Editor() {
     <Card className="w-full shadow-2xl shadow-primary/10">
       <CardHeader className="p-4 border-b">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-2 flex-wrap justify-center">
             <Label htmlFor="font-family-selector" className="text-sm font-medium shrink-0">
               Font
             </Label>
@@ -90,7 +90,7 @@ export function Editor() {
           value={text}
           onChange={(e) => setText(e.target.value)}
           className={cn(
-            "w-full h-[60vh] min-h-[400px] resize-none border-0 rounded-t-none focus-visible:ring-0 focus-visible:ring-offset-0 p-6 text-base",
+            "w-full h-[70vh] min-h-[400px] resize-none border-0 rounded-t-none focus-visible:ring-0 focus-visible:ring-offset-0 p-4 sm:p-6 text-base",
             fontFamily
           )}
           style={{ fontSize: `${fontSize}px`, lineHeight: 1.6 }}

@@ -2,8 +2,8 @@ import { Editor } from "@/components/editor";
 
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-background p-4 sm:p-8 md:p-12 lg:p-24">
-      <div className="w-full max-w-4xl space-y-8">
+    <main className="flex min-h-screen flex-col items-center justify-center bg-background p-4">
+      <div className="w-full max-w-2xl space-y-6">
         <header className="text-center">
             <h1 className="font-headline text-4xl sm:text-5xl font-extrabold tracking-tight text-foreground">
               TypeForge
